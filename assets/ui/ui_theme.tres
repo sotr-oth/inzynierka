@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://b81euftnwnakb"]
+
+[ext_resource type="FontFile" uid="uid://cvsfo57bl5d2n" path="res://assets/ui/Alkhemikal.ttf" id="1_fmcdn"]
+
+[resource]
+default_font = ExtResource("1_fmcdn")
+default_font_size = 0

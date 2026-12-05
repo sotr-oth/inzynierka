@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://xhqou2hvo4lh"]
+
+[ext_resource type="Script" uid="uid://beibk6ro3i05j" path="res://scripts/rooms/room_level.gd" id="1_h4vay"]
+[ext_resource type="Script" uid="uid://ck7xtdtrmwgb8" path="res://scripts/rooms/exit_door.gd" id="3_1udn8"]
+[ext_resource type="TileSet" uid="uid://b58eogofm3cee" path="res://assets/tilesets/tile_set.tres" id="3_8w0xn"]
+[ext_resource type="PackedScene" uid="uid://t8lmqdievmep" path="res://scenes/enemy.tscn" id="4_8w0xn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gvjnl"]
+size = Vector2(16, 16)
+
+[node name="Room" type="Node2D" unique_id=1678763767]
+script = ExtResource("1_h4vay")
+key_min_steps_from_entry = 3
+key_min_steps_from_exit = 3
+enemy_scene = ExtResource("4_8w0xn")
+
+[node name="Floor" type="TileMapLayer" parent="." unique_id=177328100]
+tile_set = ExtResource("3_8w0xn")
+
+[node name="Walls" type="TileMapLayer" parent="." unique_id=1876792173]
+tile_set = ExtResource("3_8w0xn")
+
+[node name="Entry" type="Marker2D" parent="." unique_id=1568691924]
+
+[node name="Exit" type="Area2D" parent="." unique_id=1049995181]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("3_1udn8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=945014301]
+shape = SubResource("RectangleShape2D_gvjnl")
+
+[node name="PatrolRoutes" type="Node2D" parent="." unique_id=1003592369]

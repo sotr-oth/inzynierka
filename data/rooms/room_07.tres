@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RoomData" format=3 uid="uid://dmqfc1ev5y1i7"]
+
+[ext_resource type="PackedScene" uid="uid://ubhwoh8gq1p3" path="res://scenes/rooms/room_07.tscn" id="1_t6on8"]
+[ext_resource type="Script" uid="uid://cfo1exb3o3hki" path="res://scripts/rooms/room_data.gd" id="2_i1rm7"]
+
+[resource]
+script = ExtResource("2_i1rm7")
+scene = ExtResource("1_t6on8")
+metadata/_custom_type_script = "uid://cfo1exb3o3hki"

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RunConfig" format=3 uid="uid://tspr5mseg0p8"]
+
+[ext_resource type="Script" uid="uid://cfo1exb3o3hki" path="res://scripts/rooms/room_data.gd" id="1_4b42m"]
+[ext_resource type="Resource" uid="uid://dyu5n3usa1p1p" path="res://data/rooms/corridor_01.tres" id="2_mn2wd"]
+[ext_resource type="Resource" uid="uid://dapnnuqloh40t" path="res://data/rooms/finish_room.tres" id="3_0pcqs"]
+[ext_resource type="Resource" uid="uid://cwcwg6thgbo2i" path="res://data/rooms/corridor_02.tres" id="3_l6wci"]
+[ext_resource type="Resource" uid="uid://c0ouohsimdtkk" path="res://data/rooms/room_01.tres" id="4_0pcqs"]
+[ext_resource type="Resource" uid="uid://tc7vk7ifo7xv" path="res://data/rooms/corridor_03.tres" id="4_l6wci"]
+[ext_resource type="Resource" uid="uid://b4kk2161qjb1v" path="res://data/rooms/corridor_04.tres" id="5_50uc7"]
+[ext_resource type="Resource" uid="uid://vui8qgayplrt" path="res://data/rooms/room_02.tres" id="5_mn2wd"]
+[ext_resource type="Script" uid="uid://bf0yisxchjll0" path="res://scripts/run_config.gd" id="5_yc2t6"]
+[ext_resource type="Resource" uid="uid://bcheyfap3j7je" path="res://data/rooms/start_room.tres" id="6_50uc7"]
+[ext_resource type="Resource" uid="uid://b8sjev7122ibh" path="res://data/rooms/room_03.tres" id="9_50uc7"]
+[ext_resource type="Resource" uid="uid://dsiivbfbww7be" path="res://data/rooms/room_04.tres" id="10_mcwy5"]
+[ext_resource type="Resource" uid="uid://bwgppcis5gmbe" path="res://data/rooms/room_05.tres" id="11_f12q0"]
+[ext_resource type="Resource" uid="uid://bxnidrddckfui" path="res://data/rooms/room_06.tres" id="12_070e7"]
+[ext_resource type="Resource" uid="uid://dmqfc1ev5y1i7" path="res://data/rooms/room_07.tres" id="13_ygrvd"]
+[ext_resource type="Resource" uid="uid://boaccyoggdity" path="res://data/rooms/room_08.tres" id="14_egqa7"]
+[ext_resource type="Resource" uid="uid://uf6psqrggubk" path="res://data/rooms/room_09.tres" id="15_dxddo"]
+[ext_resource type="Resource" uid="uid://bdea3jlrwy5bp" path="res://data/rooms/room_10.tres" id="16_lowkg"]
+
+[resource]
+script = ExtResource("5_yc2t6")
+start_room = ExtResource("6_50uc7")
+finish_room = ExtResource("3_0pcqs")
+room_pool = Array[ExtResource("1_4b42m")]([ExtResource("4_0pcqs"), ExtResource("5_mn2wd"), ExtResource("9_50uc7"), ExtResource("10_mcwy5"), ExtResource("11_f12q0"), ExtResource("12_070e7"), ExtResource("13_ygrvd"), ExtResource("14_egqa7"), ExtResource("15_dxddo"), ExtResource("16_lowkg")])
+corridor_pool = Array[ExtResource("1_4b42m")]([ExtResource("2_mn2wd"), ExtResource("3_l6wci"), ExtResource("4_l6wci"), ExtResource("5_50uc7")])
+metadata/_custom_type_script = "uid://bf0yisxchjll0"

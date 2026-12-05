@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://t8lmqdievmep"]
+
+[ext_resource type="Script" uid="uid://cfokxo0ucwb20" path="res://scripts/enemy.gd" id="1_md0e3"]
+[ext_resource type="Texture2D" uid="uid://cvp3fafe2olnh" path="res://assets/enemy.png" id="2_md0e3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5dvy3"]
+radius = 4.0
+height = 14.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1184273161]
+collision_layer = 4
+motion_mode = 1
+script = ExtResource("1_md0e3")
+patrol_speed = 25.0
+investigate_speed = 30.0
+chase_speed = 75.0
+look_around_time = 8.0
+vision_range = 67.0
+awareness_gain = 3.0
+show_state_label = false
+
+[node name="VisionCone" type="Polygon2D" parent="." unique_id=1046116965]
+color = Color(1, 0.6070345, 0.5480423, 0.19607843)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=815403451]
+texture = ExtResource("2_md0e3")
+offset = Vector2(0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=780488537]
+shape = SubResource("CapsuleShape2D_5dvy3")
+
+[node name="StateLabel" type="Label" parent="." unique_id=1902409133]
+z_index = 10
+offset_right = 100.0
+offset_bottom = 58.0
+theme_override_font_sizes/font_size = 16
